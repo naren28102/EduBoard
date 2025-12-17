@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduBoard — Student Progress Dashboard</title>
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="app">
+    <nav class="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">ED</div>
+        <div>
+          <h1>EduBoard</h1>
+          <div class="muted" style="font-size:12px">Student Portal</div>
+        </div>
+      </div>
+
+      <div class="nav-links" role="navigation" aria-label="Sidebar links">
+        <a href="#" class="active"><i class="fa-solid fa-house"></i>Dashboard</a>
+        <a href="#"><i class="fa-solid fa-book"></i>Subjects</a>
+        <a href="#"><i class="fa-solid fa-calendar-check"></i>Attendance</a>
+        <a href="#"><i class="fa-solid fa-user"></i>Profile</a>
+        <a href="#"><i class="fa-solid fa-gear"></i>Settings</a>
+      </div>
+
+      <div class="profile-mini">
+        <div class="avatar-sm" aria-hidden="true">N</div>
+        <div>
+          <div style="font-weight:600">Narendran</div>
+          <div class="muted" style="font-size:12px">B.Tech — 4rd Year</div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <header class="topbar" role="banner">
+        <div class="top-left">
+          <div>
+            <h2 style="margin:0;font-size:18px">Welcome back, <span style="color:var(--accent);">Narendran</span></h2>
+            <div class="muted" style="font-size:13px">Here's your academic snapshot</div>
+          </div>
+          <div class="search" role="search" aria-label="Search assignments">
+            <i class="fa-solid fa-search muted"></i>
+            <input type="search" placeholder="Search subjects, assignments..." aria-label="Search" />
+          </div>
+        </div>
+
+        <div class="top-right">
+          <button class="icon-btn" aria-label="Notifications">
+            <div class="notif"><i class="fa-solid fa-bell"></i><span class="badge">3</span></div>
+          </button>
+          <button class="icon-btn" aria-label="Messages"><i class="fa-solid fa-envelope"></i></button>
+          <button class="icon-btn" aria-label="Settings"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+      </header>
+
+      <section class="grid" aria-label="Main dashboard content">
+
+        <div class="cards">
+          <article class="card" aria-labelledby="gpa">
+            <h3 id="gpa">GPA</h3>
+            <div class="value">8.6</div>
+            <div class="meta">Cumulative grade point average</div>
+          </article>
+
+          <article class="card" aria-labelledby="att">
+            <h3 id="att">Attendance</h3>
+            <div class="value">78%</div>
+            <div class="meta">Attendance this semester</div>
+          </article>
+
+          <article class="card" aria-labelledby="assign">
+            <h3 id="assign">Assignments Due</h3>
+            <div class="value">4</div>
+            <div class="meta">Due within 2 weeks</div>
+          </article>
+
+          <article class="card" aria-labelledby="credits">
+            <h3 id="credits">Total Credits</h3>
+            <div class="value">96</div>
+            <div class="meta">Credits completed</div>
+          </article>
+        </div>
+
+
+        <div class="main-area">
+          <section class="progress-table" aria-labelledby="progress-heading">
+            <h3 id="progress-heading" style="margin-top:0">Course progress</h3>
+
+            <table aria-describedby="progress-heading">
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Instructor</th>
+                  <th>Progress</th>
+                  <th>Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="subject-cell">
+                      <div class="subject-dot" style="background:#60a5fa"></div>
+                      <div>
+                        <div style="font-weight:600">Mathematics II</div>
+                        <div class="muted" style="font-size:12px">Calculus & Differential Equations</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Dr. Priya S</td>
+                  <td>
+                    <div class="progress-wrap" aria-hidden="true">
+                      <div class="progress-bar" style="width:84%"></div>
+                    </div>
+                    <div class="progress-meta">84%</div>
+                  </td>
+                  <td>A-</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="subject-cell">
+                      <div class="subject-dot" style="background:#34d399"></div>
+                      <div>
+                        <div style="font-weight:600">Computer Networks</div>
+                        <div class="muted" style="font-size:12px">Routing & Switching</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Mr. Rahul</td>
+                  <td>
+                    <div class="progress-wrap" aria-hidden="true">
+                      <div class="progress-bar" style="width:61%"></div>
+                    </div>
+                    <div class="progress-meta">61%</div>
+                  </td>
+                  <td>B+</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="subject-cell">
+                      <div class="subject-dot" style="background:#f97316"></div>
+                      <div>
+                        <div style="font-weight:600">Data Structures</div>
+                        <div class="muted" style="font-size:12px">Trees, Graphs, Algorithms</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Dr. Karthik</td>
+                  <td>
+                    <div class="progress-wrap" aria-hidden="true">
+                      <div class="progress-bar" style="width:73%"></div>
+                    </div>
+                    <div class="progress-meta">73%</div>
+                  </td>
+                  <td>A</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="subject-cell">
+                      <div class="subject-dot" style="background:#a78bfa"></div>
+                      <div>
+                        <div style="font-weight:600">Environmental Science</div>
+                        <div class="muted" style="font-size:12px">Sustainability & Policy</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Ms. Shreya</td>
+                  <td>
+                    <div class="progress-wrap" aria-hidden="true">
+                      <div class="progress-bar" style="width:92%"></div>
+                    </div>
+                    <div class="progress-meta">92%</div>
+                  </td>
+                  <td>A+</td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="subject-cell">
+                      <div class="subject-dot" style="background:#60a5fa"></div>
+                      <div>
+                        <div style="font-weight:600">Economics</div>
+                        <div class="muted" style="font-size:12px">Micro & Macro</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Dr. Meera</td>
+                  <td>
+                    <div class="progress-wrap" aria-hidden="true">
+                      <div class="progress-bar" style="width:55%"></div>
+                    </div>
+                    <div class="progress-meta">55%</div>
+                  </td>
+                  <td>B</td>
+                </tr>
+
+              </tbody>
+            </table>
+          </section>
+
+
+          <aside class="deadlines" aria-labelledby="deadlines-heading">
+            <h3 id="deadlines-heading">Upcoming deadlines</h3>
+            <div class="deadline-item">
+              <div class="date-badge" aria-hidden="true">
+                <div class="date-day">12</div>
+                <div class="date-month">Oct</div>
+              </div>
+              <div>
+                <div style="font-weight:600">Algorithms — Assignment 3</div>
+                <div class="muted" style="font-size:13px">Due: Oct 12, 2025 • Group submission</div>
+              </div>
+            </div>
+
+            <div class="deadline-item">
+              <div class="date-badge" aria-hidden="true">
+                <div class="date-day">17</div>
+                <div class="date-month">Oct</div>
+              </div>
+              <div>
+                <div style="font-weight:600">Environmental Report</div>
+                <div class="muted" style="font-size:13px">Due: Oct 17, 2025 • Individual</div>
+              </div>
+            </div>
+
+            <div class="deadline-item">
+              <div class="date-badge" aria-hidden="true">
+                <div class="date-day">21</div>
+                <div class="date-month">Oct</div>
+              </div>
+              <div>
+                <div style="font-weight:600">Database Project — Presentation</div>
+                <div class="muted" style="font-size:13px">Due: Oct 21, 2025 • Slides + Demo</div>
+              </div>
+            </div>
+
+          </aside>
+
+        </div>
+
+        <div class="right-area">
+          <section class="profile-card" aria-labelledby="profile-heading">
+            <div class="avatar-lg" aria-hidden="true">N</div>
+            <div class="profile-info">
+              <h2 id="profile-heading">Narendran K</h2>
+              <p class="muted">Roll No: 210521205036 <br>DMI College Of Engineering</p>
+
+              <div class="small-kv" style="margin-top:8px">
+                <div class="kv"><strong>21</strong><span>Age</span></div>
+                <div class="kv"><strong>3.3</strong><span>Semester GPA</span></div>
+                <div class="kv"><strong>78%</strong><span>Attendance</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="contact-heading">
+            <h3 id="contact-heading">Contact & academic info</h3>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+              <div class="muted"><strong>Email:</strong> nareshnarendran597@gmail.com</div>
+              <div class="muted"><strong>Department:</strong> B.Tech </div>
+              <div class="muted"><strong>College:</strong> DMI College Of Engineering</div>
+              <div class="muted"><strong>Phone:</strong> +91 9884424377</div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="quick-stats">
+            <h3 id="quick-stats">Quick performance</h3>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+              <div>
+                <div style="display:flex;justify-content:space-between;font-weight:600"><span>Semester Progress</span><span>68%</span></div>
+                <div class="progress-wrap" aria-hidden="true"><div class="progress-bar" style="width:68%"></div></div>
+              </div>
+
+              <div>
+                <div style="display:flex;justify-content:space-between;font-weight:600"><span>Attendance Target</span><span>92%</span></div>
+                <div class="progress-wrap" aria-hidden="true"><div class="progress-bar" style="width:92%"></div></div>
+              </div>
+
+            </div>
+          </section>
+
+        </div>
+
+      </section>
+    </main>
+  </div>
+</body>
+</html>
